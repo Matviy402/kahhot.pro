@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Квіз</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Старт -->
+    <div id="start-screen" class="screen">
+        <h2>Квіз по іграм</h2>
+        <button class="start-btn" id="start-btn">Почати</button>
+    </div>
+
+    <!-- Квіз -->
+    <div id="quiz-screen" class="screen hide">
+        <div class="header">
+            <span id="timer">Час: 15</span>
+            <span id="score-display">Бали: 0</span>
+        </div>
+
+        <h2 id="question-text"></h2>
+        <div id="answers-container"></div>
+    </div>
+
+    <!-- Результат -->
+    <div id="result-screen" class="screen hide">
+        <h2>Квіз завершено!</h2>
+
+        <p id="result-text"></p>
+       
+        
+
+        <button id="restart-btn">Спробувати ще</button>
+    </div>
+
+</div>
+
+<!-- Підключення JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

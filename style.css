@@ -1,0 +1,75 @@
+/* Базові налаштування */
+@import url('https://fonts.googleapis.com/css2?family=Poiret+One&display=swap');
+body {
+    font-family: 'Poiret One', sans-serif;
+    background-color: #ffffff;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    background: linear-gradient(-45deg, #1e1e2f, #3a3a6a, #6a3a6a, #1e1e2f);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+.hide {
+    display: none;
+}
+
+.correct {
+    background-color: rgb(0, 90, 0);
+    color: white;
+}
+
+.wrong {
+    background-color: rgb(180, 0, 0);
+    color: white;
+}
+
+#start-btn,
+#restart-btn {
+    padding: 10px 20px;
+}
+
+.start-btn {
+  display: inline-block;
+  padding: 15px 40px;
+  border: 1px solid #000;
+  border-radius: 50px;
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+button {
+  display: inline-block;
+  padding: 15px 40px;
+  border: 1px solid #000;
+  border-radius: 50px;
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  transition: all 0.3s;
+}
